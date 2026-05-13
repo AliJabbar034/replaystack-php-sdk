@@ -1,0 +1,90 @@
+{
+    "name": "replaystack/sdk",
+    "description": "ReplayStack PHP SDK — backend event capture, exception tracing, and replay debugging for Laravel, Symfony, Slim, and plain PHP.",
+    "type": "library",
+    "license": "MIT",
+    "keywords": [
+        "replaystack",
+        "tracereplay",
+        "observability",
+        "debugging",
+        "sdk",
+        "laravel",
+        "symfony",
+        "slim",
+        "psr-15"
+    ],
+    "homepage": "https://replaystack.dev",
+    "support": {
+        "issues": "https://github.com/replaystack/replaystack-php-sdk/issues",
+        "source": "https://github.com/replaystack/replaystack-php-sdk",
+        "docs": "https://docs.replaystack.dev"
+    },
+    "authors": [
+        {
+            "name": "ReplayStack"
+        }
+    ],
+    "require": {
+        "php": ">=8.1",
+        "ext-json": "*",
+        "ext-curl": "*"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^10.5",
+        "phpstan/phpstan": "^1.11",
+        "friendsofphp/php-cs-fixer": "^3.59",
+        "psr/http-message": "^1.1 || ^2.0",
+        "psr/http-server-middleware": "^1.0",
+        "psr/http-server-handler": "^1.0",
+        "psr/log": "^2.0 || ^3.0",
+        "nyholm/psr7": "^1.8",
+        "illuminate/contracts": "^10.0 || ^11.0 || ^12.0",
+        "illuminate/http": "^10.0 || ^11.0 || ^12.0",
+        "illuminate/support": "^10.0 || ^11.0 || ^12.0",
+        "symfony/http-kernel": "^6.0 || ^7.0",
+        "symfony/event-dispatcher": "^6.0 || ^7.0",
+        "symfony/dependency-injection": "^6.0 || ^7.0",
+        "symfony/config": "^6.0 || ^7.0",
+        "slim/slim": "^4.0"
+    },
+    "suggest": {
+        "psr/http-server-middleware": "Required to use the PSR-15 middleware (Slim, Mezzio, etc.)",
+        "illuminate/support": "Required to use the Laravel integration (^10|^11|^12).",
+        "symfony/http-kernel": "Required to use the Symfony integration (^6|^7)."
+    },
+    "autoload": {
+        "psr-4": {
+            "ReplayStack\\Sdk\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "ReplayStack\\Sdk\\Tests\\": "tests/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "ReplayStack\\Sdk\\Integrations\\Laravel\\ReplayStackServiceProvider"
+            ],
+            "aliases": {
+                "ReplayStack": "ReplayStack\\Sdk\\Integrations\\Laravel\\Facades\\ReplayStack"
+            }
+        }
+    },
+    "scripts": {
+        "test": "phpunit",
+        "phpstan": "phpstan analyse src tests --memory-limit=512M",
+        "cs-fix": "php-cs-fixer fix",
+        "cs-check": "php-cs-fixer fix --dry-run --diff"
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true,
+    "config": {
+        "sort-packages": true,
+        "allow-plugins": {
+            "composer/package-versions-deprecated": true
+        }
+    }
+}

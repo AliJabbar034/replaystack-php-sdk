@@ -1,0 +1,12 @@
+parameters:
+    level: 6
+    paths:
+        - src
+    excludePaths:
+        # Framework integrations are exercised via integration tests; they require optional deps that PHPStan can't always resolve.
+        - src/Integrations/Laravel/*
+        - src/Integrations/Symfony/*
+        - src/Integrations/Slim/*
+    treatPhpDocTypesAsCertain: false
+    ignoreErrors:
+        - identifier: missingType.iterableValue
