@@ -26,7 +26,7 @@ use ReplayStack\Sdk\Transport\TransportInterface;
 final class ReplayStack
 {
     public const SDK_NAME = 'php';
-    public const SDK_VERSION = '1.0.0';
+    public const SDK_VERSION = '1.0.3';
     public const DEFAULT_ENDPOINT = 'https://api.replaystack.co';
     public const DEFAULT_INGEST_PATH = '/api/v1/ingest/events';
     public const DEFAULT_TIMEOUT_SECONDS = 2.5;

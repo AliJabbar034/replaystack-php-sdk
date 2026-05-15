@@ -2,6 +2,8 @@
 
 > Backend event capture, exception tracing, and replay debugging for PHP — feature parity with the [TypeScript](../replaystack-sdk) and [Python](../replaystack-python-sdk) SDKs.
 
+**Packagist:** [`replaystack/sdk`](https://packagist.org/packages/replaystack/sdk)
+
 Drop-in support for **Laravel**, **Symfony**, **Slim**, and **plain PHP**. Built on PSR-7 / PSR-15 so it also slots into Mezzio, Yii 3, Tempest, Roadrunner, FrankenPHP — anything PSR-15 friendly.
 
 [![PHP Version](https://img.shields.io/badge/php-%3E%3D8.1-blue.svg)](https://www.php.net/) [![Tests](https://img.shields.io/badge/tests-44%20passing-brightgreen.svg)](#testing)

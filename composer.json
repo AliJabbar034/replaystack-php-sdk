@@ -14,11 +14,11 @@
         "slim",
         "psr-15"
     ],
-    "homepage": "https://replaystack.dev",
+    "homepage": "https://replaystack.co",
     "support": {
-        "issues": "https://github.com/replaystack/replaystack-php-sdk/issues",
-        "source": "https://github.com/replaystack/replaystack-php-sdk",
-        "docs": "https://docs.replaystack.dev"
+        "issues": "https://github.com/AliJabbar034/replaystack-php-sdk/issues",
+        "source": "https://github.com/AliJabbar034/replaystack-php-sdk",
+        "docs": "https://www.replaystack.co/docs"
     },
     "authors": [
         {

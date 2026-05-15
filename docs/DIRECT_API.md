@@ -36,7 +36,7 @@ Each request includes:
 | `x-tracereplay-api-key`           | legacy key header (kept for compatibility) |
 | `x-replaystack-api-key`           | canonical key header |
 | `x-replaystack-sdk: php`          | identifies the SDK |
-| `x-replaystack-sdk-version: 1.0.0`| package version |
+| `x-replaystack-sdk-version: 1.0.3`| package version |
 
 ## Payload reference
 
